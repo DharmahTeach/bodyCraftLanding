@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7B5CFF">
+  <title>Как считать калории по фото — BodyCraft</title>
+  <meta name="description" content="Насколько точен ИИ в подсчёте калорий по фото и почему человек почти всегда ошибается в оценке своей порции. Разбираем исследования и объясняем, как BodyCraft считает КБЖУ по одному снимку.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://bodycraft.fun/articles/photo-calories/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BodyCraft">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://bodycraft.fun/articles/photo-calories/">
+  <meta property="og:title" content="Как считать калории по фото — BodyCraft">
+  <meta property="og:description" content="Насколько точен ИИ в подсчёте калорий по фото и почему человек почти всегда ошибается в оценке своей порции. Разбираем исследования и объясняем, как BodyCraft считает КБЖУ по одному снимку.">
+  <meta property="og:image" content="https://bodycraft.fun/img/photo-calories.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Как считать калории по фото — BodyCraft">
+  <meta name="twitter:description" content="Насколько точен ИИ в подсчёте калорий по фото и почему человек почти всегда ошибается в оценке своей порции. Разбираем исследования и объясняем, как BodyCraft считает КБЖУ по одному снимку.">
+  <meta name="twitter:image" content="https://bodycraft.fun/img/photo-calories.webp">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --violet:#7B5CFF; --ink:#1e1b4b; --muted:#64748b; --line:#e2e8f0; --bg:#f8fafc; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:Manrope,system-ui,sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; }
+    a { color:var(--violet); }
+    header, footer { background:#fff; }
+    header { border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+    .bar { max-width:760px; margin:0 auto; padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .logo { font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:1.25rem; color:var(--ink); text-decoration:none; letter-spacing:-.03em; }
+    .logo span { color:var(--violet); }
+    .wrap { max-width:760px; margin:0 auto; padding:32px 20px 72px; }
+    .meta { color:var(--muted); font-size:.8rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; }
+    h1 { font-family:"Space Grotesk",sans-serif; font-size:clamp(1.6rem,3vw,2.1rem); line-height:1.25; margin:12px 0 16px; }
+    h2 { font-family:"Space Grotesk",sans-serif; font-size:1.25rem; margin:32px 0 10px; }
+    h3 { font-size:1.05rem; margin:24px 0 8px; }
+    .cover { width:100%; border-radius:20px; margin:8px 0 24px; display:block; }
+    .card { background:#fff; border:1px solid var(--line); border-radius:24px; padding:28px; box-shadow:0 10px 30px rgba(49,46,129,.06); }
+    .cta { display:inline-block; margin-top:28px; background:var(--violet); color:#fff; text-decoration:none; font-weight:700; padding:12px 18px; border-radius:14px; }
+    .related { display:grid; gap:12px; margin-top:16px; }
+    .related a { display:block; background:#fff; border:1px solid var(--line); border-radius:16px; padding:14px 16px; text-decoration:none; color:var(--ink); }
+    .related a:hover { border-color:var(--violet); }
+    footer { border-top:1px solid var(--line); color:var(--muted); font-size:.875rem; }
+    footer .bar { flex-wrap:wrap; }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--violet); }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Как считать калории и БЖУ по фото тарелки: точность ИИ против кухонных весов и глаза","description":"Насколько точен ИИ в подсчёте калорий по фото и почему человек почти всегда ошибается в оценке своей порции. Разбираем исследования и объясняем, как BodyCraft считает КБЖУ по одному снимку.","image":"https://bodycraft.fun/img/photo-calories.webp","datePublished":"2026-07-18","dateModified":"2026-07-18","inLanguage":"ru-RU","author":{"@type":"Organization","name":"BodyCraft","url":"https://bodycraft.fun/"},"publisher":{"@type":"Organization","name":"BodyCraft","url":"https://bodycraft.fun/","logo":{"@type":"ImageObject","url":"https://bodycraft.fun/icon-512.png"}},"mainEntityOfPage":"https://bodycraft.fun/articles/photo-calories/"}</script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="logo" href="/">BODY<span>CRAFT</span></a>
+      <a href="https://my.bodycraft.fun/register">Начать бесплатно</a>
+    </div>
+  </header>
+  <div class="wrap">
+    <article class="card">
+      <p class="meta">Питание · 18 июля 2026 · 7 мин</p>
+      <h1>Как считать калории и БЖУ по фото тарелки: точность ИИ против кухонных весов и глаза</h1>
+      <img class="cover" src="/img/photo-calories.webp" alt="Как считать калории и БЖУ по фото тарелки: точность ИИ против кухонных весов и глаза" width="1200" height="630">
+      
+      <p>Вы когда-нибудь считали калории в ресторане? Подозрительно смотрели на официанта и пытались угадать вес стейка на глаз? Мы тоже. Спойлер: у человека это получается плохо, и наука подтверждает это без всякой жалости.</p>
+
+      <h2>Насколько плохо человек оценивает свою тарелку</h2>
+      <p>Исследование, опубликованное в The BMJ, проверило посетителей ресторанов быстрого питания: около двух третей недооценили калорийность своего заказа, а каждый четвёртый ошибся более чем на 500 ккал — это как случайно «забыть» посчитать целый дополнительный приём пищи. Среднее занижение составило 175–259 ккал за один поход в кафе.</p>
+      <p>Дальше не легче. В исследовании молодых людей 16–26 лет только 22% смогли оценить калорийность собственной порции с точностью ±25% от реального значения — то есть даже с очень щедрым допуском на ошибку четверо из пяти не угадывали. А в крупном краудсорсинговом эксперименте с фотографиями еды обычный человек правильно (в пределах 20% от истины) оценивал калорийность блюда лишь в одном случае из четырёх.</p>
+      <p>Это не про глупость — это про устройство человеческого восприятия объёма и жирности пищи. Мозг просто не откалиброван для подсчёта граммов на глаз.</p>
+
+      <h2>Как ИИ на самом деле «видит» тарелку</h2>
+      <p>Современные мультимодальные модели делают несколько вещей одновременно:</p>
+      <ol>
+        <li><strong>Сегментация</strong> — разделяют тарелку на отдельные ингредиенты.</li>
+        <li><strong>Классификация</strong> — узнают блюдо среди тысяч вариантов.</li>
+        <li><strong>Оценка объёма</strong> — по геометрии посуды и высоте продукта прикидывают граммы.</li>
+        <li><strong>Учёт «скрытых» калорий</strong> — соусы, масло, панировка.</li>
+      </ol>
+      <p>Здесь стоит быть честными: ИИ тоже не идеален, но эволюционирует быстро. Датасет Nutrition5k от Google Research — почти 5000 реальных блюд с точными эталонными данными — показал, что базовая модель на фото и данных глубины ошибается в калориях в среднем на 15–18%, что по заявлению самих исследователей превосходит точность оценки профессиональных диетологов на той же выборке. Более новая модель 2024 года на основе Swin Transformer и EfficientNet довела точность распознавания блюда до 79,5% при погрешности калорий 14,7%.</p>
+      <p>При этом есть и слабые места: исследование в журнале Nutrients показало, что ChatGPT-4 распознаёт продукты на фото с точностью 93%, но систематически недооценивает калорийность средних и больших порций. А для сложных блюд со «скрытыми» ингредиентами — вроде плотного соуса внутри — без текстового описания состава ошибка по калориям у современных моделей может превышать 50%, зато при добавлении короткого текстового уточнения точность резко растёт: в одном из исследований 2025 года коэффициент детерминации R² по калориям вырос с 0,591 до 0,941 после того, как модели дали текстовое описание состава. Именно поэтому в BodyCraft можно не просто прислать фото, а сразу подписать блюдо словами — это заметно повышает точность разбора.</p>
+
+      <h2>Почему «скрытые» калории обманывают чаще, чем кажется</h2>
+      <p>Отдельная головная боль — соусы и панировка. В контролируемом эксперименте Университета Пенсильвании простое добавление соуса к тем же чипсам увеличило суммарное потребление калорий на 77% — с 195 до 345 ккал за один присест, и люди не компенсировали это, съедая меньше чипсов. А панировка и пористые продукты типа баклажанов или кабачков при жарке впитывают 60–100% используемого масла, тогда как плотное мясо или картофель — только 10–50%. В итоге в жареном блюде на жир может приходиться до 75% всей калорийности при рекомендуемой норме 30–35%. Глазом это не увидеть — а ИИ, обученный на изображениях реальных блюд, такие паттерны учитывает.</p>
+
+      <h2>Почему это реально работает лучше весов и дневника «на глаз»</h2>
+      <ul>
+        <li>В гостях и кафе — просто сфотографировал и забыл про кухонные весы.</li>
+        <li>Нет эффекта «я сегодня молодец, можно не считать» — фиксация происходит всегда, а не только когда есть настроение.</li>
+        <li>Меньше выгорания от дневника питания. Исследователи прямо называют этот «когнитивный налог» на подсчёт калорий одной из главных причин, почему люди бросают трекинг питания в первые недели — а автоматизация именно эту нагрузку и снимает.</li>
+      </ul>
+      <p>Показательный пример: в одном из пилотных исследований с фотофиксацией еды и автоматическим распознаванием калорий (1–2 минуты на приём пищи) отсев участников составил всего 12,2% — против типичных 40% для программ по изменению пищевого поведения без такой автоматизации.</p>
+
+      <h2>BodyCraft AI: ваш личный диетолог в кармане</h2>
+      <p>Сфотографировали завтрак — получили КБЖУ. ИИ сразу подкорректировал план на день: «добавь белка вечером» или «можно позволить кусочек шоколада — уложишься в норму». Никаких жёстких запретов, только умная корректировка на основе того, что вы съели на самом деле, а не того, что вы думаете, что съели.</p>
+      <p>Результат? Вы едите нормально, не срываетесь и стабильно двигаетесь к цели — потому что считать калории должно быть просто, а не превращаться в неоплачиваемую работу на полставки.</p>
+    
+      <p><a class="cta" href="https://my.bodycraft.fun/register">Попробовать BodyCraft бесплатно</a></p>
+    </article>
+    <section>
+      <h2>Читайте также</h2>
+      <div class="related">
+        <a href="/articles/ecto-meso-endo/"><strong>Типы телосложения: как определить свой соматотип и тренироваться с генетикой, а не против неё</strong><br><span class="meta">Типы тела · 10 мин</span></a>
+        <a href="/articles/ai-coach/"><strong>ИИ-тренер: когда виртуальный коучинг работает не хуже живого тренера</strong><br><span class="meta">ИИ в фитнесе · 9 мин</span></a>
+        <a href="/articles/muscle-asymmetry/"><strong>Мышечная асимметрия: почему одна рука больше другой и что говорит наука об её исправлении</strong><br><span class="meta">Биомеханика · 8 мин</span></a>
+      </div>
+    </section>
+  </div>
+  <footer>
+    <div class="bar">
+      <span>© 2026 BodyCraft</span>
+      <span>
+        <a href="/legal/privacy.html">Конфиденциальность</a> ·
+        <a href="/legal/terms.html">Условия</a> ·
+        <a href="https://t.me/BodyCraftAI_bot">Telegram-бот</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

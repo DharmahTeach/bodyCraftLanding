@@ -1,0 +1,25 @@
+# BodyCraft
+> AI-анализ тела по фото, Body Score, персональные тренировки и питание. Веб-приложение и Telegram-бот.
+
+- Сайт: https://bodycraft.fun/
+- Приложение: https://my.bodycraft.fun/
+- Telegram-бот: https://t.me/BodyCraftAI_bot
+- Канал: https://t.me/bodycraft_channel
+- Почта: support@bodycraft.fun
+
+## Продукт
+BodyCraft оценивает композицию тела по фотографии (процент жира, мышечная масса, пропорции, осанка), считает Body Score и строит план тренировок и питания. КБЖУ можно снять по фото тарелки. Старт бесплатный, расширенные функции — Premium.
+
+Анализ оценочный: удобен для динамики, не заменяет DEXA и клиническую диагностику. Сервис 18+.
+
+## Страницы
+- [Главная](https://bodycraft.fun/)
+- [Типы телосложения: как определить свой соматотип и тренироваться с генетикой, а не против неё](https://bodycraft.fun/articles/ecto-meso-endo/)
+- [Как считать калории и БЖУ по фото тарелки: точность ИИ против кухонных весов и глаза](https://bodycraft.fun/articles/photo-calories/)
+- [ИИ-тренер: когда виртуальный коучинг работает не хуже живого тренера](https://bodycraft.fun/articles/ai-coach/)
+- [Мышечная асимметрия: почему одна рука больше другой и что говорит наука об её исправлении](https://bodycraft.fun/articles/muscle-asymmetry/)
+- [Силовые тренировки дома: как расти без зала и железа — что говорит наука](https://bodycraft.fun/articles/home-workouts/)
+- [Конфиденциальность](https://bodycraft.fun/legal/privacy.html)
+- [Условия](https://bodycraft.fun/legal/terms.html)
+- [Cookie](https://bodycraft.fun/legal/cookies.html)
+- [Контакты](https://bodycraft.fun/legal/contact.html)
